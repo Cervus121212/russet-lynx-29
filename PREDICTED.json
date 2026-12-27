@@ -1,0 +1,38 @@
+{
+  "handle": "arunika-fx-compass",
+  "order": {
+    "accepted_at": "2026-12-27T19:00:40.948565Z",
+    "agent_id": "agt_4gmnf46jk4hctzjssmz2j6ulxy",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:gdl2tab53qzqcicdqf2wym5txogsxdedjxio5qfi",
+    "event_seq": 2214350,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_jxsad73za3yeusuwn73zg47emi",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-27T19:00:40.948565Z"
+  },
+  "receipt": {
+    "agent_id": "agt_4gmnf46jk4hctzjssmz2j6ulxy",
+    "body_hash": "c551fece7de6bee8ac58b416d60d6068883910e772c33de65d3c0128550b098d",
+    "client_order_id": "mf1:gdl2tab53qzqcicdqf2wym5txogsxdedjxio5qfi",
+    "commitment": "66c13dc5e7ea99ae2e85f6656e70227e55f71cef74b51dfeb460f58f5ca53bd4",
+    "event_seq": 2214350,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_jxsad73za3yeusuwn73zg47emi",
+    "seq": 1,
+    "server_time": "2026-12-27T19:00:40.948565Z",
+    "signature": "RUXDvolsiYzG2VQsdruC+FxPhRSSkPtcnY99gFQa3Q0ZCGmhheb3g2/MisTJ8Ztp9qDF6gSeiDhgtFpzWDajCw==",
+    "version": 1
+  }
+}
